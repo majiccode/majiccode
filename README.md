@@ -1,5 +1,3 @@
-# Hi, I’m Paul Adams 👋
-
 Polyglot programmer working with assembly, C, C++, C#, Java, JavaScript, and more.
 
 ## Support my projects
