@@ -8,3 +8,16 @@ If you find my projects useful, you can support my work with a donation. Thank y
 
 # Homepage
 https://majiccode.github.io/
+
+# Bored? Go watch some theatre shows
+https://majiccode.github.io/the-paper-stage/shows/
+
+# Like to draw like bob ross? 
+https://majiccode.github.io/nature-studio/
+
+or maybe your a more classic kind of artist...
+https://majiccode.github.io/still-life/
+
+Just some creative coding projects of mine for your enjoyment :)
+- Paul Adams
+
